@@ -10,4 +10,4 @@ Dit project is gemaakt door Laura Mostert, Bruno Bisseling, Sidney Bakker en Nie
 ## Wat is de irritatie en de oplossing?
 Onze irritatie was dat het altijd erg luidruchtig was in de werkruimtes binnen de HvA. Hier hebben we veel onderzoek naar gedaan en zijn toen tot een passende oplossing gekomen. De oplossing is een interactieve lamp die aangeeft wanneer mensen te hard praten. Ook kun je aangeven wanneer je last hebt van anderen. 
 
-<img src="../readme_images/Lamp.png" width="375px" alt="foto van interactieve lamp">
+<img width="698" alt="Lamp" src="https://user-images.githubusercontent.com/112495196/223450543-97e724bb-9aa7-4298-9a35-f89f5aca1a81.png">
